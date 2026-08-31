@@ -1,6 +1,6 @@
 #!/bin/bash
 
-log=`date "+build-%Y%m%d-%H:%M.%S.log.txt"`
+log=`date "+build-%Y%m%d-%H-%M.%S.log.txt"`
 echo=/bin/echo
 
 arduino="/Applications/Arduino-1.8.2.app/Contents/MacOS/Arduino"
